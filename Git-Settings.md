@@ -181,13 +181,3 @@ sudo pacman -S pcsclite
 sudo systemctl enable pcscd
 sudo systemctl start pcscd
 ```
-
-## Your Current Yubikey Details
-
-Signature Key: `72EAE34C7119DCD6B14AED47E4DDE05DB3D40497`
-Key-ID: `E4DDE05DB3D40497`
-
-## See Also
-
-- `docs/yubikey-pam-u2f.md` - Yubikey for sudo without password
-- `git/.gitconfig` - Base Git configuration
