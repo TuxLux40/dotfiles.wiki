@@ -1,53 +1,16 @@
-This guide explains how to use a YubiKey to approve `sudo` without typing a password. It corresponds to `scripts/yk-pam.sh` and includes verification and rollback steps.
+# YubiKey Sudo (No Password)
 
-Table of Contents
+Use YubiKey touch instead of typing password for `sudo`. Falls back to password if key missing.
 
-1. Summary
-2. Prerequisites
-3. One-command setup
-4. Script changes
-5. Manual enrollment
-6. Testing
-7. Adding a backup key
-8. Recovery and rollback
-9. Troubleshooting
-10. FAQ
+## Quick Setup
 
----
+Install `pam_u2f` first:
 
-1. Summary
+- Arch: `pam-u2f`
+- Debian/Ubuntu: `libpam-u2f`
+- Fedora/RHEL: `pam-u2f`
 
-- Touch your YubiKey to approve `sudo` instead of typing your password.
-- If your key isn’t present or fails, you can still fall back to your normal password.
-- Your key identity is stored in a small file in your home folder: `~/.config/Yubico/u2f_keys`.
-
-This is implemented using the Linux PAM module `pam_u2f` with the setting `auth sufficient pam_u2f.so cue` in `/etc/pam.d/sudo`.
-
-- “sufficient” means: If YubiKey works, you’re in. If not, your password still works.
-- “cue” makes `sudo` show a friendly prompt to touch the key.
-
----
-
----
-
-2. Prerequisites
-
-- A YubiKey that supports U2F/FIDO2 (almost all recent YubiKeys do).
-- The `pam_u2f` software installed. Package names by distro:
-  - Arch/Manjaro: `pam-u2f`
-  - Debian/Ubuntu: `libpam-u2f`
-  - Fedora/RHEL/CentOS/Rocky: `pam-u2f`
-- Your user account must be able to use `sudo`.
-
-Optional but helpful:
-
-- YubiKey Manager (GUI/CLI) to check device configuration.
-
----
-
----
-
-3. One-command setup (recommended)
+Then run the script:
 
 Run the repo’s script. It will back up your current settings, add the PAM line, and enroll your YubiKey.
 

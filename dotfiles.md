@@ -1,27 +1,8 @@
-# Dotfile Symlinks Script
+# Dotfiles Symlink Management
 
-This guide documents the `scripts/dotfile-symlinks.sh` utility used to link (and selectively copy) configuration files from this repository into your home directory on Linux.
+Links config files from repo → `~/.config/`. Safe to re-run (idempotent).
 
-## Goals and Scope
-
-- Keep dotfiles in version control under this repo
-- Idempotently link them into `$HOME` / `$XDG_CONFIG_HOME`
-- Support multiple Linux hosts and arbitrary clone locations
-- Provide safe, readable output and a dry-run mode
-
-> Note: This script targets GNU/Linux (GNU coreutils). Some flags differ on macOS/BSD and are not officially supported here.
-
-## What it does
-
-- Detects the repository root based on the script path
-- Resolves `$XDG_CONFIG_HOME` or defaults to `~/.config`
-- Creates parent directories as needed
-- Creates or updates symlinks with `ln -sfn` (does not dereference an existing destination link)
-- Copies specific files with `cp -u` (only if newer)
-- Skips operations when the source and destination resolve to the same path
-- Provides clear, colorized output with icons
-
-## Quick start
+## Usage
 
 ```bash
 # Preview actions without applying changes

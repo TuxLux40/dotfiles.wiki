@@ -1,14 +1,8 @@
-# OS Detection Script Documentation
+# OS Detection Script
 
-## Overview
+Cross-distro OS and package manager detection. **Source it, don't execute.**
 
-The `detect-os.sh` script provides comprehensive operating system and package manager detection for use across all your shell scripts. It exports environment variables and helper functions that make writing cross-platform scripts much easier.
-
-## Usage
-
-### Sourcing the Script
-
-To use the OS detection in your scripts, simply source it:
+## Usage Pattern
 
 ```bash
 #!/usr/bin/env bash

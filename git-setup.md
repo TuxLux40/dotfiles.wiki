@@ -1,60 +1,6 @@
-# Git with GPG/Yubikey for Verified Commits
+# Git + GPG/YubiKey Signing
 
-This guide shows how to set up your Yubikey with GPG for signed Git commits.
-
-## Prerequisites
-
-- Yubikey with GPG key already configured
-- `gpg`, `git` installed
-- Yubikey plugged in
-
-## Step 1: Retrieve Public Key from Yubikey
-
-If you don't have your public key yet, you can export it as follows:
-
-```fish
-# Display Yubikey card status
-gpg --card-status
-
-# Fetch public key from keyserver (if stored there)
-# Replace with your actual Signature Key ID
-gpg --recv-keys YOUR_SIGNATURE_KEY_ID
-
-# OR: Import public key from file
-gpg --import /path/to/public-key.asc
-```
-
-### Fetch Public Key from Yubikey Stubs
-
-```fish
-# Enter GPG card editor
-gpg --card-edit
-
-# Type the following command:
-# gpg/card> fetch
-# gpg/card> quit
-```
-
-If `fetch` doesn't work, you'll need a backup of your public key.
-
-## Step 2: Determine GPG Key ID
-
-```fish
-# List all keys with long key IDs
-gpg --list-secret-keys --keyid-format LONG
-```
-
-The output will look something like:
-
-```
-sec>  nistp256/YOUR_KEY_ID 2025-07-06 [SC]
-      YOUR_FULL_FINGERPRINT
-      Card serial no. = 0006 XXXXXXXX
-```
-
-The Key-ID is: `YOUR_KEY_ID` (after the `/`)
-
-## Step 3: Configure Git
+## Get Your Key ID
 
 ```fish
 # Set GPG signing key (replace with your key ID)
