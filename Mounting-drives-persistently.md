@@ -1,0 +1,12 @@
+# How to mount drives persistently using fstab
+
+1. Create mount directory: `mkdir /mnt/example`
+2. Find out the UUID and device name using `sudo blkid` which gives output like this: `/dev/nvme1n1: LABEL="Steam2" UUID="71f219aa-43de-4ffe-8f87-70ac70eb1636" BLOCK_SIZE="4096" TYPE="ext4"`
+3. Add entry to `fstab` similar to this: `UUID=71f219aa-43de-4ffe-8f87-70ac70eb1636 /mnt/steam2 ext4 defaults 0 2`
+
+- **/dev/sdb1**: This is the device name of your external drive’s partition. Replace this with your actual device name.
+- **/mnt/external_drive**: This is the mount point. Replace this with your chosen mount point.
+- **ext4**: This is the filesystem type. Replace this with the correct filesystem type for your drive.
+- **defaults**: This represents a set of default mount options. We will explore customizing these options later.
+- **0**: This is the dump option, used for backup purposes. 0 indicates that this partition is not included in backups.
+- **2**: This is the fsck option, specifying the order in which the filesystem is checked during boot. 2 signifies a medium priority for checking.
