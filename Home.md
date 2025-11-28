@@ -1,29 +1,37 @@
-# TL40-Dots Quick Reference
+## TL40-Dots Wiki Overview
 
-Personal troubleshooting guides and configuration reference for my Linux setup.
+This wiki provides guides, tips, and references for system configuration, security, backup, Git, dotfiles, and tools.
 
-## 🔧 System Setup
+### Table of Contents
 
-- **[dotfiles](dotfiles)** - Symlink management for config files
-- **[scripts](scripts)** - All setup and maintenance scripts
-- **[config](config)** - Configuration file structure
-- **[os-detection](os-detection)** - Cross-distro OS detection utility
+1. **System Configuration & Security**
 
-## 🔐 Security & Authentication
+   - [config.md](config.md): General configuration
+   - [secureboot.md](secureboot.md): Secure Boot
+   - [yubikey-sudo.md](yubikey-sudo.md): Yubikey for sudo
+   - [Mounting-drives-persistently.md](Mounting-drives-persistently.md): Persistent drive mounting
+   - [os-detection.md](os-detection.md): OS detection
 
-- **[yubikey-sudo](yubikey-sudo)** - YubiKey PAM setup for sudo without passwords
-- **[secureboot](secureboot)** - UEFI Secure Boot configuration (ASUS TUF B550M)
+2. **Backup & Restore**
 
-## 🗂️ Development Tools
+   - [borg-backup.md](borg-backup.md): Backup with Borg
 
-- **[git-setup](git-setup)** - Git configuration and aliases
-- **[git](git)** - Git settings reference
+3. **Git & Version Control**
 
-## 💾 Backups
+   - [git.md](git.md): Git basics
+   - [git-setup.md](git-setup.md): Git setup
+   - [How-to-enable-signing-of-commits.md](How-to-enable-signing-of-commits.md): Commit signing
 
-- **[borg-backup](borg-backup)** - Borg mount commands for NAS backups
+4. **Dotfiles & Automation**
 
-## 📝 Misc
+   - [dotfiles.md](dotfiles.md): Dotfiles management
+   - [scripts.md](scripts.md): Useful scripts
 
-- **[misc](misc)** - Miscellaneous notes
-- **[output](output)** - Command outputs and logs
+5. **Terminal & Tools**
+   - [TUIs-for-Arch.md](TUIs-for-Arch.md): Terminal User Interfaces for Arch
+   - [misc.md](misc.md): Miscellaneous tips & tricks
+   - [output.md](output.md): Example outputs & reference
+
+---
+
+Each section contains specific guides and notes. Use the table of contents to quickly navigate to the relevant topics.
