@@ -10,3 +10,5 @@
 - **defaults**: This represents a set of default mount options. We will explore customizing these options later.
 - **0**: This is the dump option, used for backup purposes. 0 indicates that this partition is not included in backups.
 - **2**: This is the fsck option, specifying the order in which the filesystem is checked during boot. 2 signifies a medium priority for checking.
+
+[[text](https://itsfoss.gitlab.io/post/how-to-mount-a-drive-permanently-in-linux-using-fstab-a-step-by-step-guide/)](https://itsfoss.gitlab.io/post/how-to-mount-a-drive-permanently-in-linux-using-fstab-a-step-by-step-guide/)
