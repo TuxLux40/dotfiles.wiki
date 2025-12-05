@@ -127,3 +127,11 @@ sudo pacman -S pcsclite
 sudo systemctl enable pcscd
 sudo systemctl start pcscd
 ```
+
+**If pcscd crashes with `LIBUSB_ERROR_BUSY`:**
+
+See [pcscd LIBUSB_ERROR_BUSY Crash Fix](../system/pcscd-libusb-fix.md) for the solution. This is a known conflict between libfido2 and pcscd; the fix installs a udev rule to resolve it.
+
+```fish
+sudo fish /home/oliver/git/TL40-Dots/scripts/system-setup/yubikey-pcscd-fix.sh
+```
