@@ -2,10 +2,10 @@
 
 - **[Home](Home)**
 
-## Übersicht
+## Overview
 
 - [Hardware](hardware)
-- [Netzwerk](network)
+- [Network](network.md)
 - [Software](software)
 
 ## Guides
@@ -21,16 +21,16 @@
 
 ### Git
 
-- [Git Grundlagen](guides/git/git)
-- [Git Setup](guides/git/git-setup)
 - [Commit Signing](guides/git/git-commit-signing)
+- [Git Basics](guides/git/git)
+- [Git Setup](guides/git/git-setup)
 - [Gitea Root URL](guides/git/gitea-root-url)
 
 ### LLM
 
 - [Ollama ROCm Setup](guides/llm/ollama-rocm-setup)
 
-### Sicherheit
+### Security
 
 - [PGP Key Restore](guides/security/pgp-key-restore-from-backup)
 - [SecureBoot](guides/security/secureboot)
@@ -38,14 +38,14 @@
 
 ### System
 
-- [Konfiguration](guides/system/config)
+- [Configuration](guides/system/config)
 - [KInfoCenter Crash Fix](guides/system/KINFOCENTER_CRASH_FIX)
-- [Laufwerke persistent mounten](guides/system/mounting-drives-persistently)
-- [OS-Erkennung](guides/system/os-detection)
+- [Mounting Drives Persistently](guides/system/mounting-drives-persistently)
+- [OS Detection](guides/system/os-detection)
 - [PCSCD libusb Fix](guides/system/pcscd-libusb-fix)
 
 ### Tools
 
-- [Verschiedenes](guides/tools/misc)
+- [Miscellaneous](guides/tools/misc)
 - [Output](guides/tools/output)
-- [TUIs für Arch](guides/tools/tuis-for-arch)
+- [TUIs for Arch](guides/tools/tuis-for-arch)
